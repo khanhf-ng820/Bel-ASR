@@ -1,0 +1,9 @@
+noise_type,snr_db,n_utt,WER,CER,w_sub,w_del,w_ins,c_sub,c_del,c_ins
+vivos_stationary,0,246,0.2281,0.1337,518,26,19,899,265,236
+vivos_stationary,5,270,0.1108,0.0564,292,9,5,420,126,115
+vivos_stationary,10,244,0.0863,0.0414,194,12,9,265,93,80
+vivos_stationary,Overall,760,0.1404,0.0763,1004,47,33,1584,484,431
+vivos_nonstationary,0,246,0.2245,0.1315,511,26,17,862,290,225
+vivos_nonstationary,5,270,0.1093,0.0563,284,9,9,434,117,109
+vivos_nonstationary,10,244,0.0895,0.0416,201,13,9,268,96,76
+vivos_nonstationary,Overall,760,0.1397,0.0756,996,48,35,1564,503,410
